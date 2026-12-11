@@ -1,0 +1,6 @@
+MATCH CUT/
+TEXT HIGHLIGHTER/
+*.mp4
+*.mov
+Thumbs.db
+.DS_Store

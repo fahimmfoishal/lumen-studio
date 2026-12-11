@@ -1,0 +1,405 @@
+{
+    "version":  "1.3.0",
+    "date":  "2026-12-11",
+    "history":  [
+                    {
+                        "version":  "1.3.0",
+                        "date":  "2026-12-11",
+                        "text":  "1.3.0"
+                    }
+                ],
+    "files":  {
+                  "css/style.css":  {
+                                        "sha1":  "002609eb86a18ffe3e4ac32e7216e00f30d5b7de",
+                                        "size":  52434
+                                    },
+                  "CSXS/manifest.xml":  {
+                                            "sha1":  "9931bd18da4cd8c08d7c3c436065ba90798c5008",
+                                            "size":  2044
+                                        },
+                  "icons/icon.png":  {
+                                         "sha1":  "c8f62b39efb0a6dc5f2c404886d25180a62c3002",
+                                         "size":  1386
+                                     },
+                  "icons/icon@2x.png":  {
+                                            "sha1":  "f66950bab18101eec9f0a4e4d4630a2093de285e",
+                                            "size":  3688
+                                        },
+                  "icons/icon_256.png":  {
+                                             "sha1":  "ef33f8252dac5f3c4c7595c51ce4edfb69e4cc75",
+                                             "size":  31355
+                                         },
+                  "index.html":  {
+                                     "sha1":  "2fa5de27a296c152b7dd0f4e475c4a2fa50d470a",
+                                     "size":  29547
+                                 },
+                  "js/core.js":  {
+                                     "sha1":  "0f7ee850c36e5994699945a36a69ee8b724943b7",
+                                     "size":  10713
+                                 },
+                  "js/cutout.js":  {
+                                       "sha1":  "1a4d0e2165c0ae7b83097c9ba9213e5b47638b0d",
+                                       "size":  15857
+                                   },
+                  "js/editor.js":  {
+                                       "sha1":  "baa7894cfb51963cb25ea162e6d5ac174b5efd7f",
+                                       "size":  31301
+                                   },
+                  "js/engine.js":  {
+                                       "sha1":  "3655d8d6800d9b010049c580e65bf6266a7b3357",
+                                       "size":  10307
+                                   },
+                  "js/highlight.js":  {
+                                          "sha1":  "d3904c620c51471ff44e7e3a60b4bf0450aebb5c",
+                                          "size":  46495
+                                      },
+                  "js/icons.js":  {
+                                      "sha1":  "1092ba19c4dcfb1a2cb80bd8817a254c9ca36b3d",
+                                      "size":  5398
+                                  },
+                  "js/main.js":  {
+                                     "sha1":  "96a713750abd80b88c5e4fe2ca41b70c8d192030",
+                                     "size":  5392
+                                 },
+                  "js/matchcut.js":  {
+                                         "sha1":  "3879cc309299745d7a1b01e3370a659d440e5f58",
+                                         "size":  28715
+                                     },
+                  "js/ocr.js":  {
+                                    "sha1":  "99dc76625eae00261a4842f6bbf817aafbaa09f1",
+                                    "size":  13090
+                                },
+                  "js/ort-bridge.js":  {
+                                           "sha1":  "078c96c299f5cdf44e5359d38faf0ed2670f5924",
+                                           "size":  2885
+                                       },
+                  "js/paste.js":  {
+                                      "sha1":  "423a5c7d9230e15bf83aeb8d0108797dcaf8f0e7",
+                                      "size":  23741
+                                  },
+                  "js/render.js":  {
+                                       "sha1":  "2abebe7b1cab7b6d34458883e6ba55df0f3d9397",
+                                       "size":  12793
+                                   },
+                  "js/updater.js":  {
+                                        "sha1":  "bcbef6dc93cb801258837dc6a6327bfd96e29e07",
+                                        "size":  8966
+                                    },
+                  "jsx/host.jsx":  {
+                                       "sha1":  "7c504dde016ea909336b208f20b47364ff523d66",
+                                       "size":  4857
+                                   },
+                  "models/realesr-x4.onnx":  {
+                                                 "sha1":  "45ec4b94529fe416ed96ba1156c464a2293c9838",
+                                                 "size":  4857699
+                                             },
+                  "models/u2netp.onnx":  {
+                                             "sha1":  "0a99236f0d5c1916a99a8c401b23e5ef32038606",
+                                             "size":  4574861
+                                         },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/backend.d.ts":  {
+                                                                                        "sha1":  "8e57fcabc2069ad7fec4173f3f38a2f9a420d598",
+                                                                                        "size":  1231
+                                                                                    },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/backend.js":  {
+                                                                                      "sha1":  "1e0328862ba000e0da0cb4a18a9f4b277c34aa7e",
+                                                                                      "size":  181
+                                                                                  },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/backend.js.map":  {
+                                                                                          "sha1":  "3bfc5ca5caf082a6a14eb89bcd141bfff6f71d3c",
+                                                                                          "size":  177
+                                                                                      },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/backend-impl.d.ts":  {
+                                                                                             "sha1":  "87593e1e98705e8f4272306cedbeaf6a4dd5e785",
+                                                                                             "size":  847
+                                                                                         },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/backend-impl.js":  {
+                                                                                           "sha1":  "505a338564ea9711e843ccd5552a73ef96c6cbbd",
+                                                                                           "size":  3454
+                                                                                       },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/backend-impl.js.map":  {
+                                                                                               "sha1":  "2885fbefa0c39e64c92c2b91b9c1f8eb13b46b49",
+                                                                                               "size":  2409
+                                                                                           },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/env.d.ts":  {
+                                                                                    "sha1":  "7424eedd1ccbe09baae2e7d2d29e3e3a22e8fbf6",
+                                                                                    "size":  3144
+                                                                                },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/env.js":  {
+                                                                                  "sha1":  "2dc0311c6c50fc79e3133f624d63882c24be9dd9",
+                                                                                  "size":  258
+                                                                              },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/env.js.map":  {
+                                                                                      "sha1":  "444cfdad4b03dabd7ece2b549a229f90e7ccdc37",
+                                                                                      "size":  229
+                                                                                  },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/env-impl.d.ts":  {
+                                                                                         "sha1":  "130247d4c044a70c185e7b1189e891d4bdedac6e",
+                                                                                         "size":  356
+                                                                                     },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/env-impl.js":  {
+                                                                                       "sha1":  "8df90c0363fce8fc9fd20af628562faf109106fd",
+                                                                                       "size":  750
+                                                                                   },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/env-impl.js.map":  {
+                                                                                           "sha1":  "26a8f4336a89f48e4c92271bf25e4eefa5800800",
+                                                                                           "size":  672
+                                                                                       },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/index.d.ts":  {
+                                                                                      "sha1":  "bd47bd0984028ef62f5fb5675f3d88b0be99e221",
+                                                                                      "size":  758
+                                                                                  },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/index.js":  {
+                                                                                    "sha1":  "fd30aa130f2e579efb5454e586b425947008999c",
+                                                                                    "size":  887
+                                                                                },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/index.js.map":  {
+                                                                                        "sha1":  "44c524b3475ad7ce576d6c1fc02c918b06dc89e7",
+                                                                                        "size":  259
+                                                                                    },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/inference-session.d.ts":  {
+                                                                                                  "sha1":  "8ad2ee287102565361739e8629fc9e9c862f8ccd",
+                                                                                                  "size":  11568
+                                                                                              },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/inference-session.js":  {
+                                                                                                "sha1":  "28c5a676451d11be10980e8f4028d854922fc5a0",
+                                                                                                "size":  345
+                                                                                            },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/inference-session.js.map":  {
+                                                                                                    "sha1":  "9e7261ec502bb0bc1a8906e8b68643f8beeed0eb",
+                                                                                                    "size":  270
+                                                                                                },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/inference-session-impl.d.ts":  {
+                                                                                                       "sha1":  "1d91fffdf8a635e8e40f86a787a2b60f078c89d3",
+                                                                                                       "size":  1259
+                                                                                                   },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/inference-session-impl.js":  {
+                                                                                                     "sha1":  "e951e0189e6abe0cef3f091146967913569bdc5b",
+                                                                                                     "size":  7889
+                                                                                                 },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/inference-session-impl.js.map":  {
+                                                                                                         "sha1":  "4ce867cf2e0c67da6874070d00a82ca6d71af5e7",
+                                                                                                         "size":  5752
+                                                                                                     },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/onnx-value.d.ts":  {
+                                                                                           "sha1":  "b1fecdef71ff470adca52100f0ab2d82c8e21570",
+                                                                                           "size":  267
+                                                                                       },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/onnx-value.js":  {
+                                                                                         "sha1":  "5567394e57504fd8b630cf67ef9dfe1fda2c4046",
+                                                                                         "size":  145
+                                                                                     },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/onnx-value.js.map":  {
+                                                                                             "sha1":  "7a75060e20f381a6d24a3490c6de435cddd71472",
+                                                                                             "size":  139
+                                                                                         },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor.d.ts":  {
+                                                                                       "sha1":  "3cbf87aa9c887175b11c75a15fafc7b427298362",
+                                                                                       "size":  11900
+                                                                                   },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor.js":  {
+                                                                                     "sha1":  "1f1a0816434fce906f5872f0ce2881530a881090",
+                                                                                     "size":  283
+                                                                                 },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor.js.map":  {
+                                                                                         "sha1":  "4c9023a9b450095bcdc3113899a2c960a7d5eed7",
+                                                                                         "size":  238
+                                                                                     },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor-impl.d.ts":  {
+                                                                                            "sha1":  "b6c874ac5ac6c0e9d5eb16ba6228d3f8db79f10a",
+                                                                                            "size":  1459
+                                                                                        },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor-impl.js":  {
+                                                                                          "sha1":  "6b020b008db6a0314cd627502ccc4be13fb956f7",
+                                                                                          "size":  21954
+                                                                                      },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor-impl.js.map":  {
+                                                                                              "sha1":  "f5ec0e7180de15921a2156d18a14a8bb6dcd0905",
+                                                                                              "size":  15931
+                                                                                          },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor-utils.d.ts":  {
+                                                                                             "sha1":  "f2da92bf168bfdc986b58ff14e72174b14246ba8",
+                                                                                             "size":  916
+                                                                                         },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor-utils.js":  {
+                                                                                           "sha1":  "162d9177ac5c590715433fdb159b3fd3f779f51b",
+                                                                                           "size":  147
+                                                                                       },
+                  "runtime/node_modules/onnxruntime-common/dist/lib/tensor-utils.js.map":  {
+                                                                                               "sha1":  "73e5b0b970c6112fd3b9733878980128ef520eca",
+                                                                                               "size":  143
+                                                                                           },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.es5.min.js":  {
+                                                                                             "sha1":  "8213d2799b7f673096c2c3bfcff663ff6a047e05",
+                                                                                             "size":  17974
+                                                                                         },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.es5.min.js.map":  {
+                                                                                                 "sha1":  "aee1db936138819dc029b0b7cc5336fd7aae3a78",
+                                                                                                 "size":  79423
+                                                                                             },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.es6.min.js":  {
+                                                                                             "sha1":  "2d4624069f98ea6472dd866acad5f17c738f34e6",
+                                                                                             "size":  13586
+                                                                                         },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.es6.min.js.map":  {
+                                                                                                 "sha1":  "b58b9b64f2b6c6f4be946799d562426ee0d03790",
+                                                                                                 "size":  79254
+                                                                                             },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.js":  {
+                                                                                     "sha1":  "18c0c2221e327cb2eb5b77acd163cda9e540d163",
+                                                                                     "size":  168113
+                                                                                 },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.min.js":  {
+                                                                                         "sha1":  "e869477ddd1082abf2fa6ad44e6a2120d92acf33",
+                                                                                         "size":  12562
+                                                                                     },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.min.js.map":  {
+                                                                                             "sha1":  "ac90991e7e5ac7e219a0ed0684d961c9d9e8432d",
+                                                                                             "size":  79190
+                                                                                         },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.node.js":  {
+                                                                                          "sha1":  "b22409217884fcfa073177e45e5ab1f14fbc8074",
+                                                                                          "size":  12457
+                                                                                      },
+                  "runtime/node_modules/onnxruntime-common/dist/ort-common.node.js.map":  {
+                                                                                              "sha1":  "e4907e9c23c0b29846d0a3ca021fb058b226836d",
+                                                                                              "size":  78696
+                                                                                          },
+                  "runtime/node_modules/onnxruntime-common/lib/backend.ts":  {
+                                                                                 "sha1":  "83b8c77d4d2bd1b454de3156775a913628df76a1",
+                                                                                 "size":  1267
+                                                                             },
+                  "runtime/node_modules/onnxruntime-common/lib/backend-impl.ts":  {
+                                                                                      "sha1":  "e96b07577706c3793c1bda4d74dda86c348e377a",
+                                                                                      "size":  3322
+                                                                                  },
+                  "runtime/node_modules/onnxruntime-common/lib/env.ts":  {
+                                                                             "sha1":  "e054ba91aa5619475ecee4b4f6601de776044997",
+                                                                             "size":  2972
+                                                                         },
+                  "runtime/node_modules/onnxruntime-common/lib/env-impl.ts":  {
+                                                                                  "sha1":  "dbf4b8bbe7822012174301e1f7913de04d934dcc",
+                                                                                  "size":  920
+                                                                              },
+                  "runtime/node_modules/onnxruntime-common/lib/index.ts":  {
+                                                                               "sha1":  "a6e0f46e1bda2452adff6fabe9d457b6267ef11f",
+                                                                               "size":  856
+                                                                           },
+                  "runtime/node_modules/onnxruntime-common/lib/inference-session.ts":  {
+                                                                                           "sha1":  "75776cc65e854fac7969cad7bd0d49e9eb90e0b1",
+                                                                                           "size":  12131
+                                                                                       },
+                  "runtime/node_modules/onnxruntime-common/lib/inference-session-impl.ts":  {
+                                                                                                "sha1":  "7da6e58a286d052070f809305176e7c3d1dd9c49",
+                                                                                                "size":  8164
+                                                                                            },
+                  "runtime/node_modules/onnxruntime-common/lib/onnx-value.ts":  {
+                                                                                    "sha1":  "4875a272789c2ea4e754523fcebfc558aec69e8d",
+                                                                                    "size":  351
+                                                                                },
+                  "runtime/node_modules/onnxruntime-common/lib/tensor.ts":  {
+                                                                                "sha1":  "0c27e7caeea8cd2591611ce0d0d38cb74a106b3c",
+                                                                                "size":  12349
+                                                                            },
+                  "runtime/node_modules/onnxruntime-common/lib/tensor-impl.ts":  {
+                                                                                     "sha1":  "d94e712393cc9b692d961cae094afa9790ce6884",
+                                                                                     "size":  20849
+                                                                                 },
+                  "runtime/node_modules/onnxruntime-common/lib/tensor-utils.ts":  {
+                                                                                      "sha1":  "c9ba2875d4e4118d1720de74901211fc16487292",
+                                                                                      "size":  1002
+                                                                                  },
+                  "runtime/node_modules/onnxruntime-common/package.json":  {
+                                                                               "sha1":  "f606a86c3eee5d40f94328dd5457b062aeff1109",
+                                                                               "size":  724
+                                                                           },
+                  "runtime/node_modules/onnxruntime-common/README.md":  {
+                                                                            "sha1":  "0985eec56d0cc7f3d227b16713a0d33a569d0bd1",
+                                                                            "size":  497
+                                                                        },
+                  "runtime/node_modules/onnxruntime-node/bin/napi-v3/darwin/arm64/libonnxruntime.1.14.0.dylib":  {
+                                                                                                                     "sha1":  "3ec407909f2d51979ac46098e59b90e889e61ccc",
+                                                                                                                     "size":  21163400
+                                                                                                                 },
+                  "runtime/node_modules/onnxruntime-node/bin/napi-v3/darwin/arm64/onnxruntime_binding.node":  {
+                                                                                                                  "sha1":  "3befe77453da9c2f020d6d24a153a1efca31a2cc",
+                                                                                                                  "size":  187269
+                                                                                                              },
+                  "runtime/node_modules/onnxruntime-node/bin/napi-v3/darwin/x64/libonnxruntime.1.14.0.dylib":  {
+                                                                                                                   "sha1":  "daa56e653757ed90f81cea76fb6c24c8ea410a3d",
+                                                                                                                   "size":  23843048
+                                                                                                               },
+                  "runtime/node_modules/onnxruntime-node/bin/napi-v3/darwin/x64/onnxruntime_binding.node":  {
+                                                                                                                "sha1":  "93cee836be19cdd267f9f5bd2e71bcc0f27c2bd0",
+                                                                                                                "size":  171840
+                                                                                                            },
+                  "runtime/node_modules/onnxruntime-node/bin/napi-v3/win32/x64/onnxruntime.dll":  {
+                                                                                                      "sha1":  "f542d46c556a66954a355ae1f36d8ec5b16712fa",
+                                                                                                      "size":  9271704
+                                                                                                  },
+                  "runtime/node_modules/onnxruntime-node/bin/napi-v3/win32/x64/onnxruntime_binding.node":  {
+                                                                                                               "sha1":  "deba543b543e096b2e2446e41173e03134140ca1",
+                                                                                                               "size":  215448
+                                                                                                           },
+                  "runtime/node_modules/onnxruntime-node/bin/napi-v3/win32/x64/onnxruntime_providers_shared.dll":  {
+                                                                                                                       "sha1":  "12b90bc4b698a24a7e78d716e7d215d430aa4293",
+                                                                                                                       "size":  22432
+                                                                                                                   },
+                  "runtime/node_modules/onnxruntime-node/dist/backend.d.ts":  {
+                                                                                  "sha1":  "dbe59e5543399aa1161612aa23812fd61a4e0afe",
+                                                                                  "size":  364
+                                                                              },
+                  "runtime/node_modules/onnxruntime-node/dist/backend.js":  {
+                                                                                "sha1":  "772bb4f5aa70305fd21e49e8195350b2659a0436",
+                                                                                "size":  3625
+                                                                            },
+                  "runtime/node_modules/onnxruntime-node/dist/backend.js.map":  {
+                                                                                    "sha1":  "f1aa3dc667d3f425b64f826bd3f7ffe4ed5f07cd",
+                                                                                    "size":  1633
+                                                                                },
+                  "runtime/node_modules/onnxruntime-node/dist/binding.d.ts":  {
+                                                                                  "sha1":  "daaceae49b703a8defcf5b202dc7b3d9b853b979",
+                                                                                  "size":  1027
+                                                                              },
+                  "runtime/node_modules/onnxruntime-node/dist/binding.js":  {
+                                                                                "sha1":  "aa693205ee5f9ad577e261c15d545792f499f698",
+                                                                                "size":  468
+                                                                            },
+                  "runtime/node_modules/onnxruntime-node/dist/binding.js.map":  {
+                                                                                    "sha1":  "ce8b264bb6d438d4932821c529cc484f457014d7",
+                                                                                    "size":  251
+                                                                                },
+                  "runtime/node_modules/onnxruntime-node/dist/index.d.ts":  {
+                                                                                "sha1":  "4901075fe23b6c180586541fa9eec6e1c051e715",
+                                                                                "size":  36
+                                                                            },
+                  "runtime/node_modules/onnxruntime-node/dist/index.js":  {
+                                                                              "sha1":  "c517408d130703ac1e2b452001192638072cc231",
+                                                                              "size":  1125
+                                                                          },
+                  "runtime/node_modules/onnxruntime-node/dist/index.js.map":  {
+                                                                                  "sha1":  "7f6ca90357d841cefb25ec0dd69b12eed4321b8a",
+                                                                                  "size":  240
+                                                                              },
+                  "runtime/node_modules/onnxruntime-node/package.json":  {
+                                                                             "sha1":  "3fabe16da83e0d6db0169fe45f229b6ee859c557",
+                                                                             "size":  1620
+                                                                         },
+                  "runtime/ort-web/ort.wasm.min.js":  {
+                                                          "sha1":  "ed77d375daa1f1e59eb222151833436cc1dd42ce",
+                                                          "size":  166355
+                                                      },
+                  "runtime/ort-web/ort-wasm.wasm":  {
+                                                        "sha1":  "fb001689d36c6df360e1ba882c604aa923f73d9b",
+                                                        "size":  9223228
+                                                    },
+                  "runtime/ort-web/ort-wasm-simd.wasm":  {
+                                                             "sha1":  "c68cf4846ed0db0f78755a320d5c3f2bef963329",
+                                                             "size":  10014674
+                                                         },
+                  "update.json":  {
+                                      "sha1":  "0d9076dff95ff39c8cebb6e1cd5a9b748ef393da",
+                                      "size":  71
+                                  }
+              }
+}
